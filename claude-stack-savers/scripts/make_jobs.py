@@ -1,7 +1,7 @@
 # 6 tasks x 5 arms x 2 reps (rep 2 run after rep 1). Arms: baseline, each saver alone, all three stacked.
 import os
 E = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-S = "/workspace/work/tig/_harness/fixtures/SUITE14"
+S = os.environ.get("SUITE14_DIR", "SUITE14")  # path to the 14-package JS fixture
 TASKS = ["N01_median", "N02_duration", "N03_csv", "T05_stale", "T07_multihunk", "T10_replace_all"]
 MD = f"{E}/scripts/short619.md"
 LEAN = "--flag=--disable-slash-commands"          # + strict-mcp (run_cc default)
